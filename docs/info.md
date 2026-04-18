@@ -9,12 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
-
+There are two passwords. The correct one is 111000, this will make the seven segment display show "O" (for Open). The incorrent one which is 111111 will not allow the user to input passwords further. The display will constantly show an "L" (for Lock)
 ## How to test
 
-Explain how to use your project
+The user who knows the password will not input 111111 knowing it will disable the password system. They will input the correct password.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+LEDs and Seven Segment display
